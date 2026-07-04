@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom-timer</title>
+
+    <style>
+        *{
+            margin: 0;
+        }
+
+        .main{
+            width: 100vw;
+            height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .center {
+            width: 60%;
+            height: 40%;
+            background-color: lightgray;
+            box-shadow: 20px 20px 10px dimgray;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        .first,
+        .second {
+            width: 100%;
+            height: 100%;
+        }
+
+        .first {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 3rem;
+            font-family: algerian;
+        }
+
+        .second {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .items{
+            width: 24%;
+            text-align: center;
+        }
+
+        .items h3,
+        .items h4 {
+            background-color: black;
+            color: white;
+            padding: 20px 0;
+        }
+
+        .items h3{
+            background-color: navy;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="center">
+            <div class="first">
+                Time in Birtday 2026
+            </div>
+
+            <div class="second">
+                <div class="items">
+                    <h3 id="days">00</h3>
+                    <h4>Days</h4>
+                </div>
+
+                <div class="items">
+                    <h3 id="hours">00</h3>
+                    <h4>Hours</h4>
+                </div>
+
+                <div class="items">
+                    <h3 id="minutes">00</h3>
+                    <h4>Minutes</h4>
+                </div>
+
+                <div class="items">
+                    <h3 id="seconds">00</h3>
+                    <h4>Seconds</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        const center = document.querySelector(".center") 
+        const first = document.querySelector(".first")
+        const second = document.querySelector(".second")
+
+        const days = document.querySelector("#days")
+        const hours = document.querySelector("#hours")
+        const minutes = document.querySelector("#minutes")
+        const seconds = document.querySelector("#seconds")
+
+        let targetTime = new Date(2026, 0)
+        setInterval(() => {
+            let currentTime = new Date()
+            let diff = targetTime - currentTime
+            if(diff > 1) {
+                let num = parseInt(diff / (1000 * 60 * 60 * 24))
+                days.innerHTML = `${num < 10 ? '0' + num : num}`
+
+                num = parseInt(diff / (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+                hours.innerHTML = `${num < 10 ? '0' + num : num}`
+
+                num = parseInt(diff / (1000 * 60 * 60)) / (1000 * 60)
+                minutes.innerHTML = `${num < 10 ? '0' + num : num}`
+
+                num = parseInt(diff / (1000 * 60)) / (1000)
+                seconds.innerHTML = `${num < 10 ? '0' + num : num}`
+            } else {
+                center.removeChild(second)
+                first.innerHTML = "Happy Birthday Vishant"
+            }
+        }, 1000)
+    </script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listener</title>
+
+    <style>
+        *{
+            margin: 0;
+        }
+
+        .main{
+            width: 100vw;
+            height: 100vh;
+        }
+
+        .child1,
+        .child2,
+        .child3,
+        .child4,
+        .child5 {
+            width: 80%;
+            height: 80%;
+        }
+
+        .main,
+        .child2,
+        .child4{
+            background-color: gray;
+        }
+
+        .child1,
+        .child3,
+        .child5 {
+            background-color: lightgray;
+        }
+
+        .main,
+        .child1,
+        .child2,
+        .child3,
+        .child4,
+        .child5 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="child1">
+            <div class="child2">
+                <div class="child3">
+                    <div class="child4">
+                        <div class="child5">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        var main = document.querySelector(".main")
+        var child1 = document.querySelector(".child1")
+        var child2 = document.querySelector(".child2")
+        var child3 = document.querySelector(".child3")
+        var child4 = document.querySelector(".child4")
+        var child5 = document.querySelector(".child5")
+
+        main.addEventListener("click", ()=> alert("Main Div Event is Called"), true)
+        child.addEventListener("click", ()=> alert("Child1 Div Event is Called"), true)
+        child.addEventListener("click", ()=> alert("Child2 Div Event is Called"), true)
+        child.addEventListener("click", ()=> alert("Child3 Div Event is Called"), true)
+        child.addEventListener("click", ()=> alert("Child4 Div Event is Called"), true)
+        child.addEventListener("click", ()=> alert("Child5 Div Event is Called"), true)
+        
+
+    </script>
+</body>
+</html>

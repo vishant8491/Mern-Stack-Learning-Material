@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+}
+
+.main {
+    width: 100vw;
+    height: 100vh;
+}
+
+.center {
+    width: 80%;
+    margin: auto;
+
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.first,
+.second {
+    width: 100%;
+}
+
+.first{
+    height: 7%;
+}
+
+.first form{
+    display: flex;
+}
+
+.first input {
+    width: 90%;
+    padding: 10px;
+}
+
+.first button {
+    width: 10%;
+    background-color: dimgray;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.second{
+    width: 90%;
+    overflow: auto;
+}
+
+.second ::-webkit-scrollbar {
+    display: none;
+}
+
+.items{
+    display: flex;
+    justify-content: space-between;
+    background-color: gray;
+    color: white;
+    padding: 10px;
+
+    text-transform: capitalize;
+}
+
+.items:nth-child(even){
+    background-color: white;
+    color: black;
+}
+
+.items div {
+    width: 50%;
+}
+
+.items a{
+    color: white;
+    text-decoration: none;
+}

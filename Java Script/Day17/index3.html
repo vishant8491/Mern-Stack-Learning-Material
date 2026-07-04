@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Events</title>
+
+    <style>
+        *{
+            margin: 0;
+        }
+
+        .main {
+            height: 50vh;
+            width: 50vw;
+            background-color: yellow;
+            color: white;
+            font-size: 1.2rem;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+<!-- onmouseover: Jab mouse cursor kisi element ke upar aata hai.
+onmouseenter: Jab mouse element ke area mein enter karta hai (flicker nahi karta).
+onmousedown: Jab mouse ka button dabaya (press) jata hai.
+onmouseup: Jab dabaya hua mouse button chhoda (release) jata hai.
+onclick: Jab element par click pura hota hai (Press + Release).
+ondblclick: Jab element par jaldi-jaldi do baar click kiya jata hai.
+onmousemove: Jab mouse cursor element ke andar hilta (move karta) hai.
+onmousewheel: Jab mouse ka scroll wheel ghumaya jata hai.
+onmouseout: Jab mouse cursor element se bahar nikalta hai.
+onmouseleave: Jab mouse element se puri tarah bahar chala jata hai (smooth behavior). -->
+
+    <div class="main"
+    onmouseover="fun1()"   
+    onmouseenter="fun2()"
+    onmousedown="fun3()"
+    onmouseup="fun4()"
+    onclick="fun5()"
+    ondblclick="fun6()"
+    onmousemove="fun7()"
+    onmousewheel="fun8()"
+    onmouseout="fun9()"
+    onmouseleave="fun10()"
+    >
+        No Event
+    </div>
+
+    <script>
+        var main = document.querySelector(".main");
+
+        function fun1(){
+            main.style.backgroundColor = "navy"
+            main.style.color = "white"
+            main.innerHTML = "onmouseover event is emmited"
+            console.log("onmouseover event is emmited")
+        }
+
+        function fun2(){
+            main.style.backgroundColor = "red"
+            main.style.color = "white"
+            main.innerHTML = "onmouseenter event is emmited"
+            console.log("onmouseenter event is emmited")
+        }
+
+        function fun3(){
+            main.style.backgroundColor = "blue"
+            main.style.color = "white"
+            main.innerHTML = "onmousedown event is emmited"
+            console.log("onmousedown event is emmited")
+        }
+
+        function fun4(){
+            main.style.backgroundColor = "green"
+            main.style.color = "white"
+            main.innerHTML = "onmouseup event is emmited"
+            console.log("onmouseup event is emmited")
+        }
+
+        function fun5(){
+            main.style.backgroundColor = "skyblue"
+            main.style.color = "white"
+            main.innerHTML = "onClick event is emmited"
+            console.log("onClick event is emmited")
+        }
+
+        function fun6(){
+            main.style.backgroundColor = "orange"
+            main.style.color = "white"
+            main.innerHTML = "ondbClick event is emmited"
+            console.log("ondbClick event is emmited")
+        }
+
+        function fun7(){
+            main.style.backgroundColor = "red"
+            main.style.color = "white"
+            main.innerHTML = "onmousemove event is emmited"
+            console.log("onmousemove event is emmited")
+        }
+
+        function fun8(){
+            main.style.backgroundColor = "navy"
+            main.style.color = "white"
+            main.innerHTML = "onmousewheel event is emmited"
+            console.log("onmousewheel event is emmited")
+        }
+
+        function fun9(){
+            main.style.backgroundColor = "navy"
+            main.style.color = "white"
+            main.innerHTML = "onmouseout event is emmited"
+            console.log("onmouseout event is emmited")
+        }
+
+        function fun10(){
+            main.style.backgroundColor = "navy"
+            main.style.color = "white"
+            main.innerHTML = "onmouseleave event is emmited"
+            console.log("onmouseleave event is emmited")
+        }
+    </script>
+</body>
+</html>

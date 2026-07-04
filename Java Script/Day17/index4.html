@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keyboard Events in DOM</title>
+
+    <style>
+      * {
+        margin: 0;
+      }
+
+      .main {
+        width: 100vw;
+        height: 100vh;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .center {
+        width: 80%;
+        height: 100vh;
+      }
+      .center h3,
+      .center h4 {
+        background-color: dimgray;
+        color: white;
+        text-align: center;
+        padding: 10px;
+        margin-bottom: 10px;
+      }
+      .center input {
+        width: 99.3%;
+        padding: 10px 0;
+        margin-bottom: 10px;
+      }
+      .center button {
+        width: 100%;
+        background-color: dimgray;
+        padding: 10px;
+        color: white;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="center">
+        <h3>Keyboard events</h3>
+        <h4 id="hname">Full Name :</h4>
+        <input
+          type="text"
+          name="name"
+          id="name"
+          placeholder="Full Name"
+          required
+          minlength="3"
+          maxlength="30"
+          onkeydown="fun1(event)"
+          onkeypress="fun2(event)"
+          onkeyup="fun3(event)"
+        />
+        <button onclick="postData()">Submit</button>
+      </div>
+    </div>
+
+
+    <script>
+        function fun1(event){
+            // console.log(event)
+            // console.log(event.target)
+            // console.log(event.target.style)
+            event.target.style.backgroundColor = "lightgray"
+        }
+
+        function fun2(event){
+            event.target.style.backgroundColor = "lightpink"
+        }
+
+        function fun3(event){
+            let input = event.target
+            let heading = document.getElementById(`h${input.id}`)
+
+            heading.innerHTML = `${input.placeholder} : ${input.value}`
+
+            console.log(`Type           :   ${input.type}`) 
+            console.log(`Name           :   ${input.name}`) 
+            console.log(`Id             :   ${input.id}`) 
+            console.log(`Placeholder    :   ${input.placeholder}`) 
+            console.log(`Min Length     :   ${input.minlength}`) 
+            console.log(`Max Length     :   ${input.maxlength}`) 
+            console.log(`Required       :   ${input.required}`) 
+            console.log(`Value          :   ${input.value}`) 
+            console.log(`Key            :   ${input.key}`) 
+        }
+
+        function postData(){
+            alert(`Hello : ${document.getElementById("name").value}`)
+        }
+
+    </script>
+  </body>
+</html>
+
+<!--
+1. onkeydown  : Jab keyboard ka koi bhi button dabana shuru (press) kiya jata hai.
+2. onkeypress : Jab user koi aisa button dabata hai jo screen par character (akshar) type karta hai.
+3. onkeyup    : Jab dabaya hua keyboard button chhoda (release) jata hai.
+ -->

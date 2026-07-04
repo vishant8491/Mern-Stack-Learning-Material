@@ -1,0 +1,68 @@
+BOM(Browser Object Model):
+window object represent BOM
+
+Window Size
+Two properties can be used to determine the size of the browser window
+
+Both properties return the sizes in pixels:
+
+window.innerHeight - the inner height of the browser window (in pixels)
+window.innerWidth - the inner width of the browser window (in pixels)
+
+window.open() - open a new window
+eg. window.open("https://www.google.com)
+window.close() - close the current
+
+Window Screen
+The window.screen object can be written the window prefix
+The window.screen object can be written without the window prefix
+
+Properties:
+
+screen.width : property returns the width of the visitor's screen in pixels.
+screen.height : property returns the height of the visitor's screen in pixels.
+screen.availWidth : property returns the width of the visitor's screen, in pixels, minus
+interface features like the Windows Taskbar.
+screen.availHeight : property returns the height of the visitor's screen, in pixels, minus
+interface features like the Windows Taskbar
+
+
+Window Location
+The window.location object can be written without the window prefix.
+
+window.location.href        returns the href (URL) of the current page
+window.location.hostname    returns the domain name of the web hostname
+window.location.pathname    returns the path and filename of the current page
+window.location.protocol    returns the web protocol used (http: or https:)
+
+
+Window History
+The window.history object can be written without the window prefix.
+
+To protect the privacy of the users, there are limitations to how Javascript can
+access this object.
+
+
+Some methods:
+
+history.back() - same as clicking back in the browser
+history.forward() - same as clicking forward in the browser
+
+
+
+Window Navigator
+The window.navigator object can be written without the window prefix
+
+navigator.cookieEnabled
+navigator.appCodeName
+navigator.platform
+
+
+Alert Box
+Prompt Box
+Confirm Box
+
+if(window.confirm("Are You Sure to DElete that Item")){
+    ...
+    Write Your Delete LOgic Here
+}
