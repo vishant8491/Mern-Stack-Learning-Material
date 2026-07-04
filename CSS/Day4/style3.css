@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+
+body{
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.conatainer{
+    display: flex;
+    width: 900px;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.left{
+    flex: 1;
+    background: linear-gradient(135deg, #1976d2, #1565c0);
+    color: #fff;
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.left h2{
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.signin-link{
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+
+.signin-link:hover{
+    background: rgba(255, 255, 255, 0.4);
+}
+
+
+.right{
+    flex: 1;
+    padding: 60px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.right h2{
+    font-size: 28px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+input {
+  margin-bottom: 15px;
+  padding: 12px;
+  border: none;
+  outline: none;
+  border-radius: 6px;
+  background-color: #f1f1f1;
+  font-size: 14px;
+}
+
+button {
+  background-color: #1976d2;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+
+button:hover {
+  background-color: #0d47a1;
+}
+
+.or-text {
+  margin: 20px 0 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons img {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .left, .right {
+    padding: 40px 30px;
+  }
+}

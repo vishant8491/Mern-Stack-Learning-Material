@@ -1,0 +1,29 @@
+/* h1{
+    background-color: goldenrod;
+} */
+
+
+
+/* Inline CSS
+id (Priority)
+class (Priority)
+tag (h1,h2)
+Ordering important(Tie)*/
+
+
+
+h2{
+    background-color: lightgreen !important;
+}
+
+h1{
+    background-color: aqua;
+}
+
+#firstId{
+    background-color: pink; 
+}
+
+.classA{
+    background-color: green;
+}

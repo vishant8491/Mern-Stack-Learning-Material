@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-color: rgb(221, 221, 221);
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+}
+
+#container{
+    width: 60vw;
+    height: 75vh;
+    background-color: white;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    border-radius: 20px;
+}
+
+.left{
+    height: 100vh;
+    width: 50%;
+    background-color: rgb(53,122,244);
+}
+
+.left>h1{
+    color: white;
+    position: relative;
+    top: 175px;
+    text-align: center;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.left>p{
+    color: white;
+    padding: 62px;
+    letter-spacing: 1px;
+    text-align: center;
+    margin-top: 135px;
+}
+
+.left>.signin{
+    width: 320px;
+    height: 50px;
+    position: relative;
+    left: 70px;
+    border-radius: 25px;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: rgb(37,100,236);
+    cursor: pointer;
+}
+
+.right{
+    height: 100vh;
+    width: 50%;
+    background-color: white;
+}
+
+.right>h1{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.right>form{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 11%;
+    width: 78%;
+    margin-top: 30px;
+}
+
+.right>form>input{
+  margin-bottom: 24px;
+  padding: 12px;
+  border: none;
+  outline: none;
+  border-radius: 6px;
+  background-color: #f1f1f1;
+  font-size: 18px;
+}
+
+button{
+    height: 46px;
+    background-color: rgb(37,100,236);
+    border: none;
+    outline: none;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.right>p{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.right>.social-icons{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.social-icons>a>img{
+    height: 30px;
+    width: 30px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}

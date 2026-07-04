@@ -1,0 +1,24 @@
+#container{
+    height: 200px;
+    width: 300px;
+    background-color: red;
+    position: relative;
+}
+
+#firstcon{
+    height: 80px;
+    width: 300px;
+    background-color: rgb(24, 24, 187);
+    position: absolute;
+    top: 60px;
+}
+
+#secondcon{
+    height: 68px;
+    width: 68px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    left: 115px;
+    top: 6px;
+}

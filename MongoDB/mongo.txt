@@ -1,0 +1,125 @@
+// Introduction to Mongo DB :   Mongo Db is an open sourec cross platform no sql database document-oriented 
+                                database management system developed by mongo db incorporation in 2009. 
+                                Mongo db was written in c,c++,js and python. Mongo db stores data in  flexible 
+                                json like format called document.Mongo db is designed to handle large volume of 
+                                data with high performance,sacalability and flexibility Unlike traditional RDBMS 
+                                that stores data in tables and rows. Mongo db stores data in collections and document 
+                                which makes it more suitable for modern web applications where data structure can 
+                                change frequently.  
+
+
+// key features of mongo db : 
+
+1. Document oriented database : Mongo db stores data in form of documets(similar to json objects) which allow us to store 
+                                in more natural way each document can have a different structure which provide flexibility 
+                                and eliminates the need for fixed schema.
+
+2. Schema flexibility : unlike relational databases mongo db does not required a pre defined schema this means developer can 
+                        easily modify the structure of data without affecting existing data which makes it ideal for applications 
+                        where requirement changes frequently.
+
+3. High Performance :   Mongo db provide high performance due to its non relational nature and efficent data storage. it supports 
+                        indexing which improves query speed and helps in faster data retrival.
+
+4. Scalability :    Mongo db is high scalable and support horizontal scaling through a process called sharding. This allow data to be 
+                    distributed across multiple servers making it suitable for handling large scale applications. 
+
+5. Indexing Support :   Mongo db support various types of indexes such as single field,compound,and text indexes. Indexing helps us to improve 
+                        the performance of searching query and data retrival operations.
+
+6. Replication :    Mongo db provide data replication through replica sets this ensure high avilability and data redundancy by maintining 
+                    multiple copies of data across different servers.
+
+7. Aggregation Framework :  Mongo db include a powerful aggregation framework that allow developers to perform complex data processing and 
+                            transformation such as filtering,grouping and sorting data.
+
+8. Support for Big data and realtime application :  Mongo db is capable of handling large amounts of data and supports realtime data processing 
+                                                    making it suitable for applications that require quick data updates and analysis.
+
+
+// Application of Mongo DB :
+1. CMS(Content management system)
+2. e-commerce applications
+3. realtime applications
+4. big data applications
+5. mobile applications
+6. IOT applications
+7. Social Media applications
+
+
+// Mongo DB Terminologies : 
+
+1. Database :   Database in mongo db is container for collections. it is used to organize data into logical group for ex an e-commerce application 
+                has seperate datbases, user, products etc.
+
+2. Collections :    A collection is a group of related documents in mongo db. it is similar to RDBMS but unlike tables. collection do not enforce a fixed a schema.
+
+3. Document :   Document is a basic unit of data in mongo db. it is stored in a json like format called bson and consist data in key,value pair.
+
+4. BSON :   Bson is a format used by mongo db to store documents internally. it is an extended version of json that support additional data types like date and binary date.
+
+5. Field :  A field is a key,value pair within a document it is similar to column in RDBMS.
+
+6. _ID :    Each document in mongo db constains a unique _id which adds the primary key this field uniquely identified within a collection is automatically generated if not provided.
+
+7. Index :  An index is used to improve the performance of queryies it allow mongo db  to quickly locate data without scanning the entire collection. Indexes are similar to indexes to RDBMS.
+
+8. Cursor : Cursor is a pointer to the result set of a query when a query is executed mongo db return a cursor which can be used to iterate through the result one by one instead of 
+            loading all data at once.
+
+9. Embedded Document :  An embedded documet is a doccument stored inside another document this allow mongo db to represent complex data structure and relationship within a single document. 
+
+10. Reference : A reference is used to link one document to another using the id field. it is similar to foriegn key in RDBMS and data needs to be store in seperate collection. 
+
+11. Replica Set :   it helps to provide high availability because if primary node (main server) is crashed due to some reason then mongo db provide data from secondary node(copies of primary node). 
+
+12. Sharding :  Sharding is a method of distributing data across multiple server to improve scalability. it allow mongo db to handle large dataset by splitting data into smaller parts 
+                and storing them across different machine.
+
+
+// BSON vs JSON :  
+
+// JSON Defination :    It is a lightweight data interchange format used for storing and exchanging data between client and server. it is human readable and consist of key,value pair.
+                        json is widely used in web application because it is easy to understand and supported by allmost all programming language.
+
+// BSON :   it is a binary encoded format used internally by mongo db to store documents. it extend json by supporting additional data types in dates such as data,binary data and 
+            object id, and it is optimized by fast storage and retrival.
+
+// Mongo DB Ecosystem : 
+1. Mongo D :    Mongo D is the core Mongo DB server process it provide runtime environment for handling database operation. it is responsible for handling database operation such as 
+                data storage, queries,indexing and replication. when we start mongo db we are actually running the mongo d process in the background. 
+
+2. Mongosh :    Mongoose is a mongo db cell which is modern and interactive. it replace the old mongo cell  and provide a better development experience with improved features better 
+                error handling and full js support for interacting with database.
+
+3. Mongo Db Compass :   Mongo DB compass is a official GUI tool for mongo db. it allow developer to visually explore data,run query,create indexing, and analyse database performance 
+                        without using the CLI. 
+
+4. Mongo DB Atlas : Mongo DB Atlas is fully managed cloud database service provided by mongo db. it allow developer to deploy manage and scale mongo db databases in the cloud without 
+                    worrying about infrastructure. Atlas provide features like automatic backup,replication,sharding,security and global distribution. 
+
+5. Mongoose :   Mongoose ia an object data modeling(ODM) library for node js and mongo db. it provide a schema based solution to model application data. MOngoose helps developer to define 
+                structure,validation and relationship in Mongo DB making data handling more organize and easier to manage application.
+
+
+// Mongo DB Installation :  
+1. Mongo db server community download mongo DB.
+2. Then go to website of Mongo DB Compass and download mongo db compass
+3. And then download Mongo DB Shell 
+4. install mongo db,then mongo db compass and then mongo db shell
+
+
+// What is MVC Architecture :   MVC is a Software architectural pattern used to organize and structure of an application by dividing it into 3 main components model,view and controller. 
+                                MVC helps in seperating in bussiness logic, user interface and request handling. This seperation improves code organization, maintaibility, stablity and 
+                                makes large application easier to manage.
+
+// Model :  Model represent the data layer of the application. it is responible for handling data, database interaction and business logic related to data. In Node js application 
+            models are created using mongoose when working with mongo DB. The model defined the structure of data perform validation and communicate with the database to store and retrieve information.
+
+// Views :  The view represent the presentation layer. Presentation layer which displaying data to the user. In express js application views are created using template engine likes js, pug, handlebars. 
+            The view takes data from controller and renders data into html which is then send to the client(browser). it focuses only on how data is presented not how is processed.
+
+// Controller:  The controller acts as intermediary between model and view. It handles http incoming request, process user input, interacting with the model to fetch update data, and then sends the appropriate response.
+
+// for encoding install -> npm i body-parser
+// nodemon index.js -e js,hbs

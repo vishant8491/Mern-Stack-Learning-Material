@@ -1,0 +1,12 @@
+// What is Restful Api :    A Restful API (Representational State Transfer) in Node.js using the Express framework is a standard way to build web services
+                            that allows clients to interact with data using the HTTP methods. Express simplifies this process by providing a robust set of 
+                            features for routing and middleware.
+
+// Core Concepts of Restful APIs : 
+1. Resources :  Data entities (e.g. users,products) are treated as resources and identified by unique URLs (endpoints).
+2. Statelessness :  Each request from a client contains all necessary information to be processed, the server does not store session state.
+3. HTTP Methods :   Standard verbs are used to perform CRUD (Create, Read, Update, Delete) operations.
+    *GET        :   Retrieve a resource.
+    *POST       :   Create a new resouces.
+    *PUT/PATCH  :   Update an existing resource(PUT for full,PATCH for partial).
+    *DELETE     :   Remove a resource. 

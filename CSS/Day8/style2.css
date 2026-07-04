@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+
+.container{
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    perspective: 800px;
+}
+
+.box{
+    height: 150px;
+    width: 150px;
+    background-color: orange;
+    cursor: pointer;
+    transition: all 3s;
+    /* transform: translateX(100px);
+    transform: translateY(100px); */
+    /* transform: rotate(30deg); */
+    /* transform: skew(30deg); */
+    /* transform: skewX(30deg); */
+    /* transform: skewY(-30deg); */
+    transform: translateZ(200px);
+}
+
+.box:hover{
+    /* transform: scale(2);
+    transform: scaleX(2);
+    transform: scaleY(2);
+    transform: translate(100px, 200px);
+    transform: translateX(100px);
+    transform: translateY(100px); */
+    transform: rotateX(60deg);
+}

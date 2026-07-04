@@ -1,0 +1,54 @@
+// Introduction to Express Js : Express Js is a fast, lightweight, flexible unopinionated minimalist webframework of Node Js.
+                                Express Js developed by TJ Holowaychuk in 2010 at Open Js Foundation. Express Js is used to 
+                                build web servers and api. it simplify servers side development by providing a set of powerful 
+                                features for handling http request routing middleware and responses. Express js is widely used in 
+                                modern web development along with Node Js.
+
+// Key features :  
+
+1. Minimal and lightweight framework  : Express js is designed to be minimal which means it provide the essential features required 
+                                        to build a web application. It does not import strict rules or structure that gives developer 
+                                        the flexibilty to design the application according the their need.
+
+2. Routing Mechanism    :   Express js provide a poerful routing system that allow developers to define different urls and specify how the
+                            server should respond to client request. it support http method like get, post, put and delete making it easier 
+                            to build Restful Api. This routing helps us to organize the application logically.
+
+3. Middleware Support : Middleware is one of the most imp features of Express js it refers to function that executes during the request, response
+                        cycle. Middleware can be used task authentication, login , error handling and data parsing.
+
+4. Easy Integration with Database :   Express Js can easily connect with databases such as mongo db, mysql, postgreSql it works well with library 
+                                      like moongose  with Mongo Db. Enabling developer to manage data efficiently and build data driven application.
+
+5. Template Engine Support :    Exprees js support various template engines like ejs, pug, hbs, handlebars etc these engines helps us to generate 
+                                dynamic html pages by combing template with data.
+
+6. Restful Api development  :   Express js is widely used for building restful api. it allow developer to handle http request and responses making 
+                                it suitable for backend services that communicate with frontend application or mobile applications. 
+
+7. High Performance :   Since express js is built on node js it takes benefits from node js like non blocking and asynchronous architecture this allow 
+                        it to handle multiple request simultaneously making it highly efficient for real time application.
+
+8. Vast Ecosystem and Community Support :   Express js has vast community and library support many plugins and middleware package are available through 
+                                            npm which makes development faster and efficient. 
+
+
+// applications of Express Js :   
+1. Web development
+2. Restful api development
+3. backend of single page development
+4. realtime applications
+5. microservices
+6. e-commerce platforms
+7. content management system
+
+npm init -y
+npm i express
+
+
+// Using Template engines with express :    A template engine enables you to use static template files in your application. At runtime, the template engine
+                                            replaces variables in a template file with actual values, and tranforms the template into an HTML file sent to the 
+                                            client. This approach makes it easier to design an HTML page.
+                                            The Express application generator uses Pug as its default, but it also supports Handlebars and EJS among others.
+                    
+npm i hbs

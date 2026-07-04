@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form2</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+    <form action="">
+    <div>
+        <label>Name</label>
+        <input type="text" name="name" placeholder="Full Name">
+    </div>
+    <div>
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter Email">
+    </div>
+    <div>
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter Password" id="password">
+        <span class="material-symbols-outlined" style="cursor: pointer" id="btn" onclick="fun()">visibility</span>
+    </div>
+     <div>
+        <label>Search</label>
+        <input type="search" name="search" placeholder="Search Something">
+    </div>
+     <div>
+        <label>Age</label>
+        <input type="number" name="age" placeholder="Person Age" value="20" min="20" max="40">
+    </div>
+     <div>
+        <label>URL</label>
+        <input type="url" name="url" placeholder="Enter Url">
+    </div>
+     <div>
+        <label>Phone No</label>
+        <input type="tel" name="Phone" placeholder="Enter Phone" pattern="[6-9]{1}[0-9]{9}">
+    </div>
+    <button type="reset">Reset</button>
+    <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        var password = document.getElementById("password");
+        var btn = document.getElementById("btn");
+
+        function fun(){
+            if(btn.innerHTML==="visibility"){
+                password.type="text"
+                btn.innerHTML="visibility_off"
+            } else {
+                password.type="password"
+                btn.innerHTML="visibility"
+            }
+        }
+    </script>
+</body>
+</html>

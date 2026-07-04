@@ -1,0 +1,208 @@
+/* Tag Element Selector */
+
+
+/* h1{
+    background-color: antiquewhite;
+}
+
+h2{
+    background-color: azure;
+}
+
+ul{
+    background-color: aquamarine;
+}    */
+
+
+
+
+
+/* Id Selector */
+
+
+
+
+/* #first{
+    background-color: aquamarine;
+}
+
+#second{
+    background-color: antiquewhite;
+} */
+
+
+
+
+
+/* Class Selector */
+
+
+
+/* .first{
+    background-color: antiquewhite;
+}
+
+.second{
+    background-color: antiquewhite;
+}
+
+.veglist{
+    background-color: rgb(171, 60, 171);
+} */
+
+
+
+
+
+/* group selector */
+
+
+
+
+/* .first,.second{
+    background-color: burlywood;
+}
+
+
+#first,#second{
+    background-color: bisque;
+} */
+
+
+
+
+/* RGB color */
+
+
+
+/* h1{
+    background-color: rgb(134, 210, 210);
+} */
+
+
+
+
+/* rgba transparency */
+
+
+
+/* h1{
+    background-color: rgb(101, 154, 137,0.6);
+} */
+
+
+
+
+/* Hexadecimal Color */
+
+
+
+/* h1{
+    background-color: #ff6347;
+} */
+
+
+
+
+
+/* Font Size */
+
+
+
+/* h1{
+    font-size: 50px;
+} */
+
+
+
+
+/* em in unit */
+
+
+/* ul{
+    font-size: 80px;
+}
+
+li{
+    font: 1.2em;
+} */
+
+
+
+
+
+/* rem unit */
+
+
+/* html{
+    font-size: 40px;
+}
+
+h2{
+    font-size: 2rem;
+} */
+
+
+
+
+/* vw,vh */
+
+/* 
+li{
+    font-size: 5vw;
+}
+
+li{
+    font-size: 5vh;
+} */
+
+
+
+
+
+/* unit in % */
+
+
+/* li{
+    font-size: 50%;
+} */
+
+
+
+
+
+/* Font Family */
+
+
+
+/* h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} */
+
+
+
+
+/* Font Weight */
+
+
+
+/* h1{
+    font-weight: 700;
+} */
+
+
+
+
+/* Font Style */
+
+
+
+/* h1{
+    font-family: "BBH Sans Hegarty", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+} */
+
+
+
+

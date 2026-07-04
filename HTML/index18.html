@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form6</title>
+</head>
+<body>
+    <form action="" method="post" enctype="multipart/form-data">
+        <div>
+            <label>Range</label>
+            <input type="range" name="range" id="range" min="0" max="1000" value="500" step="100" oninput="fun()">
+            <span id="rangeSpan">500</span>
+        </div>
+        <div>
+            <label>Color</label>
+            <input type="color" name="color">
+        </div>
+        <div>
+            <input type="hidden" name="id">
+        </div>
+        <div>
+            <label>Image</label>
+            <input type="image" src="Images/image1.jpg" height="100px" width="180px">
+        </div>
+        <div>
+            <label>File</label>
+            <input type="file" name="file" multiple>
+        </div>
+
+        <div>
+            <button type="reset">Reset</button>
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+
+    <script>
+        var range = document.getElementById("range");
+        var rangeSpan = document.getElementById("rangeSpan");
+
+        function fun(){
+            rangeSpan.innerHTML = range.value;
+        }
+    </script>
+
+
+
+
+    <form>
+       <label for="name">Name:</label>
+       <input type="text" name="userName" id="name">
+
+       <br><br>
+
+       <label for="fatherName">Father Name:</label>
+       <input type="text" name="userFname" id="fatherName">
+
+       <br><br>
+
+       <label for="age">Age:</label>
+       <input type="number" name="userAge" id="age">
+
+       <br><br>
+
+       <label for="passwod">Password</label>
+       <input type="password" name="userPass" id="passwod">
+
+       <br><br>
+
+       <input type="submit">
+
+    </form>
+
+
+<form>
+     <label for="male">Male</label>
+    <input type="radio" name="gender" id="male" value="male">
+
+    <label for="female">Female</label>
+    <input type="radio" name="gender" id="female" value="female">
+
+    <label for="other">Other</label>
+    <input type="radio" name="gender" id="other" value="other">
+
+    <br><br>
+
+    <input type="submit">
+</form>
+
+
+
+<form>
+    <label for="hindi">Hindi</label>
+    <input type="radio" name="subject" id="hindi" value="hindi">
+
+    <label for="english">English</label>
+    <input type="radio" name="subject" id="english" value="english">
+
+    <label for="math">Math</label>
+    <input type="radio" name="subject" id="math" value="math" checked>
+
+    <label for="chemistry">Chemistry</label>
+    <input type="radio" name="subject" id="chemistry" value="chemistry">
+
+    <label for="physics">Physics</label>
+    <input type="radio" name="subject" id="physics" value="physics">
+
+    <label for="biology">Biology</label>
+    <input type="radio" name="subject" id="biology" value="biology">
+
+    <br><br>
+
+    <input type="submit">
+</form>
+
+
+</body>
+</html>

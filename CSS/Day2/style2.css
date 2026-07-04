@@ -1,0 +1,53 @@
+/* span{
+    background-color: skyblue;
+} */
+
+
+/* span{
+    background-color: aquamarine;
+} */
+
+/* Universal selector */
+
+
+/* *{
+    margin: 0;
+    padding: 0px;
+} */
+
+h1{
+    background-color: skyblue;
+    height: 300px;
+    width: 300px;
+    border: 10px solid black;
+    /* padding: 40px; */
+    /* display: inline; */
+    display: inline-block;
+    box-sizing: content-box;
+}
+
+
+h2{
+    background-color: yellow;
+    height: 300px;
+    width: 300px;
+    border: 10px solid black;
+    padding: 20px;
+    /* display: inline; */
+    display: inline-block;
+    box-sizing: border-box;
+}
+span{
+    background-color: skyblue;
+    height: 200px;
+    width: 300px;
+    /* padding: 20px;
+    margin: 20px; */
+    /* margin-bottom: 150px;
+    margin-top: 50px; */
+    /* padding-bottom: 50px; */
+    padding-left: 30px;
+    padding-right: 40px;
+    margin-left: 30px;
+    margin-right: 20px;
+}

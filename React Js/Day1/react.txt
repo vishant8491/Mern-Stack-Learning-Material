@@ -1,0 +1,377 @@
+// React js is a javascript library developed by jordan walke in 2013 in facebook now meta 
+// React is popular js library used for building user interfaces particularly for single page applications
+where seamless and responsive user experience is crucial.
+// React allowed developers to create web applications that can update and render efficiently in respone to data changes.
+
+// Key features of React js
+
+// Component based architecture -> react divides the UI into reusable components making it easier to manage and reuse code.
+Each component has its own logic and control its own rendering which promotes code readbality and help us to maintain large project.
+
+// Virtual Dom -> React use a Virtual DOM Which is a lightweight copy the real DOM When Changes Occurs react Updates the Virtual DOM First
+Then Compare it to Previous Version and Apply changes in real DOM Where Required. This Process Improves Performance Specially in Application 
+With frequent updates. 
+
+// JSX -> React Use JSX which is a syntax that allow html to be written within js. jsx simplify the process of writting components 
+and makes the code readable as it resemble html and allow integration of js function.
+
+// Unidirectional data flow -> In React data flows in a single direction from parent to child components with simplifying debugging 
+and managing data this unidirectional data flow makes the application structure more predictable and easy to understand.
+
+// Declarative UI -> React Allow Developers to describe how the UI should look at any point in time and react takes care of updating 
+it based on data changes. This declarative approach reduce the complexity of UI updates and makes the code more predictable.
+
+// State and Lifcycle Management -> React components have a state which is an object that represent component  specific data.
+React provides lifecycle method (componentDidMount(), componentDidUpdate(), shouldComponentUpdate(), constructor(), render etc 
+in Class Components and Hooks in Functional Components like useEffect(), useState(), useMemo etc) that allow developers to hook 
+into defferent states of the components existence such as mounting, updating and unmounting allowing in dynamic and interactive User 
+Interfaces vast ecosystem and community support. React has large ecosystem of library tools and community  support it integrates well 
+with library like redux, react-router-dom and others that can extend its functionality.   
+
+
+// Application Of React js
+
+1. Fronted of web application 
+2. Single Page Application
+3. E-Commerce Platform 
+4. Social Media Platform 
+5. Admin Panels
+6. Frontend of real-time application
+
+
+// To Install React Follow these steps
+
+1.npm create vite@latest folder-name
+2.Select a framework -> React
+3.Select a variant -> javaScript
+4.Use rolldown-vite -> no
+5.Install with npm and start now -> yes
+
+Port Number -> 65535 port has by IP
+babel compiler convert React js code in plain js
+to create node modules npm i
+
+
+delete app.jsx
+delete app.Css
+delete content in index.Css
+
+import { createRoot } from 'react-dom/client'
+createRoot(document.getElementById('root')).render(
+)
+
+// index.html Biolerplate code in React js -> 
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>first</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+
+
+// main.jsx boilerplate code in react js -> 
+
+import { createRoot } from 'react-dom/client'
+createRoot(document.getElementById('root')).render(
+ <h1>Hello World</h1>
+)
+
+rfc
+npm i react-router-dom
+
+// require means cjs(common js)
+// import means mjs(modern js)
+
+// What is Component -> In React a component is a reusable peace of UI or building block of a UI. Component independent piece of code how the UI 
+Should look and behave. Each component has own logic, state management and rendering.
+
+// Types of Components ->
+1. Class Component -> 
+
+
+
+// Javascript Modules Or ES Module -> Js or ES Module are a way to organize and reuse code by splitting into seperate file and importing the only the part you need
+Each module is a seperate file with its own scope so variables and function defined in one module would not  interfere with other.
+
+
+// State -> In React, state is a component's personal memory used to store data that changes over time and influences what is displayed on 
+the screen. When a computer's state changes, React automatically re-renders the component to update the UI to reflect the new data.
+
+
+1. Request Parameters 
+   http: //localhost:5173/profile/Vishant/Student/189000
+
+2. Query Parameters
+   http://localhost:5173/contactus?name=Vishant&email=vishantpal62@gmail.com&phone=8923577237
+
+
+// Bootstrap -> Bootstrap is the most popular free and open-source front-end framework for building responsive, mobile-first websites.
+it provides a collection of pre-wrtten html, css and javaScript components and templates that help developers create visually appealing 
+and consistent web interfaces quickly and efficiently.
+
+
+useEffect -> useEffect is a React Hook that lets you synchronize a component with an external system
+useEffect(setup, dependencies)
+*Usage ->
+1. Connecting to an external system
+2. Wrapping Effects in custom Hooks
+3. Controlling a non-React widget
+4. Fetching data with Effects
+5. Specifying reactive dependencies
+6. Updating state based on previous state from an Effects
+7. Removing unnecessary object dependencies
+8. Removing unnecessary function dependencies
+9. Reading the latest props and state from an Effects
+10.Displaying different content on the server and the client
+
+*Parameters ->
+.setup -> The function with your Effects logic. Your setup function may also optionally return 
+          a cleanup function.When your component commits,React will run your setup function .
+          After every commit with changed dependencies, React will first run the cleanup function
+          (if you provided it) with the old values, and then run your setup function with the new values. 
+          After your component is removed from the DOM, React will run your cleanup function.
+
+    
+.optional dependencies -> The list of all reactive values referenced inside of the setup code.
+                          Reactive values include props,state,and all the variables and functions
+                          declared directly inside your component body. if your linter is configured 
+                          for React, it will verify that every reactive value is correctly specified
+                          as a dependency. The list of dependencies must have a constant number of 
+                          items and be written inline like [dep1,dep2,dep3]. React will compare Each
+                          dependencies with its previous value using the object.js comparision. if you 
+                          omit this argument, your Effect will re-run after every commit of component.
+                          See the difference between passing an array of dependencies, an empty array,
+                          and no dependencies at all.
+
+*Returns -> useEffect returns undefined
+
+
+
+
+// useMemo -> useMemo is a React Hook that lets you cache the result of a calculation between re-renders
+
+const cacheValue = useMemo(calculateValue, dependencies)
+
+*Usage -> 
+1. Skipping expensive recalculations
+2. Skipping re-rendering of components
+3. Preventing an Effect from firing too often
+4. Memoizing a dependency of another Hook
+5. Memoizing a function
+
+*Parameters -> 
+
+// calculateValue -> The function calculating the value that you want to cache. it should be pure, should
+                    take no arguments, and should return a value of any type. React will call your function 
+                    during the initial renders, On next renders React will return the same value again if the
+                    dependencies have not changed since the last render. Otherwise, it will call calculateValue
+                    return its result, and store it so it can be reused later.
+
+// dependencies ->  same as UseEffect but dependencies is mandatory not optional
+
+// Returns -> On the initial render, useMemo returns the result of calling calculateValue with no arguments.
+              During next renders, it will either return an already stored value from the last render 
+              (if the dependencies haven't changed), or call calculateValue again, and return the result that
+              calculateValue has returned.
+
+
+
+// useCallback ->   useCallback is React Hook that lets you cache a function definition between re-renders.
+
+                    const cachedFn = useCallback(fn, dependencies)
+
+*Usage ->   
+1. Skipping re-rendering of components
+2. Updating state from a memoized useCallback
+3. Preventing an Effect from firing too often
+4. Optimizing a custom Hook
+
+
+*Troubleshooting ->
+1. Every time my component renders, useCallback returns a different function
+2. I need to call useCallback for each list item in a loop, but it's not allowed
+
+*Parameters -> 
+
+// fn       ->      The function value that you want to cache. it can take any arguments and return any values.
+                    React will return (not call!) your function back to you during the initial render. On next 
+                    render. On next renders, React will give you the same function again if the dependencies have 
+                    not cahnged since the last render. Otherwise, it will give you the function that you have passed
+                    during the current render, and store it in case it can be reused later. React will not call your
+                    function. The function is returned to you can decide when and whether to call it.
+
+// dependencies ->  The list of all reactive values referenced inside of the fn code. Reactive values include props,state
+                    all the variables and functions declared directly inside your component body. If your linter is configured
+                    for React, it will verify that every reactive value is correctly specified as a dependency. The list of 
+                    dependencies must have a constant number of items and be written inline like [dep1, dep2, dep3]. React will
+                    compare each dependency with its previous value using the object.js comparision algorith.
+
+
+// Returns       -> On the initial render, useCallback returns the fn function you have passed. During the subsequent render, 
+                    it will either return  an already stored fn function from the last render (if the dependencies have not changed), 
+                    or return the fn function you have passed during this render.
+
+
+//useRef         -> useRef is a React Hook that lets you reference a value that's not needed for rendering.
+                    const ref = useRef(initialValue)
+
+*Usage ->
+1. Referencing a value with a ref
+2. Manipulating the DOM with a ref
+3. Avoiding recreating the ref contents
+
+*Troubleshooting ->
+1. I can't get a ref to a custom component
+
+
+// Parameters     ->  
+
+*initialValues:   The value you want the ref object's current property to be initially. It can be a value of any type. 
+                  This argument is ignored after the initial render.
+
+*Returns      :   useRef returns an object with a single property.
+
+// current    :   Initially, it's set to the initialValue you have passed. You can later set it to something else. 
+                  If you pass the ref object to React as a ref attribute to a JSX nopde, React will set its current property.
+                  On the next renders, useRef will return the same object.
+
+
+                        
+// React Props Drilling : Prop drilling is the process of passing data(props) from a parent component down through multiple 
+                          layers of intermediate components in a React component tree to a deeply nested component that 
+                          actually needs tha data. The intermediate components do not use the data themselves; they merely 
+                          forward the props to the next level down.
+
+
+// Why it's a Concern :     While prop drilling is a core mechanism of how data flows in React (Parent-to-child) and is fine 
+                            for small, simple applications, it can become problematic as an application grows.
+
+1. Code Readability and Maintainability : It becomes difficult to track the flow of data through many layers, making the 
+                                          codebase harder to navigate and understand.
+
+2. Component Reusability                : Components that have to pass down unrelated props are tightly coupled to the parent's 
+                                          data structure, which limits their reusability in different parts of the application.
+
+3. Refactoring Complexity               : If a prop needs to be changed or removed, a developer might have to update all intermediate 
+                                          components in the chain, increasing the risk of introducing bugs.           
+
+
+// Solution : 1. React Context API 
+              2. Third Party Library LIke : Redux/Zustand/MobX 
+
+
+// React Context API  ->  The React Context API is a Built-in feature that enables you to share data,state, or functions across 
+                          your component tree without explicitly passing props down manually at every level (a problem known as "prop drilling").
+                          It is ideal for "global" data like UI themes, authentication status, or locate preference.
+
+                          Key Components of the Context API include React.createContext(), which creates a context object; Context.Provider, which 
+                          supplies the context data to components using a value prop; and the useContext(Context) hook for functional components using 
+                          a value prop; and the useContext(Context) hook for functional components to access the context value and subscribe to updates.
+
+
+// UseContext    ->   useContext is a React Hook that lets you read and subscribe to context from your component.
+                      const value = useContext(SomeContext)
+
+*Usage  ->
+1. Passing data deeply into the tree
+2. Updating data passed via context
+3. Specifying a fallback default value
+4. Overriding context for a part of the tree
+5. Optimizing re-renders when passing objects and functions
+
+
+// Reference -> useContext(SomeContext)
+                Call useCallback at the top level of your component to read and subscribe to context.
+
+// Parameters -> 
+
+* SomeContext ->  The context that you've previously created with createContext. The context itself 
+                  does not hold the information, it only represents the kind of information you can 
+                  provide or read from components.
+
+* Returns ->      useContext returns the value for the calling component. It is determined as the value passed
+                  to the closest SomeContext above the calling component in the tree. If there is no such provider,
+                  then the returned value will be the defaultValue you have passed to createContext for that context. 
+                  The returned value is always up-to-date. React automatically re-renders components that read some 
+                  context if it changes.
+
+// Swiper Slide -> For Swip the div
+import { Swiper, SwiperSlide } from "swiper/react";
+import "swiper/css";
+npm i swiper
+
+command for create global db in pc : npm i -g json-server
+command for run data server : json-server data.json --watch --port 8000
+http://localhost:8000/maincategory
+
+dataTable for create data table in the project
+
+// What is Redux ->   Redux is a predictable state management library for js application. It helps us to Manage the application 
+                      state in a centralized store which makes easier to debug test and maintain complex apps.
+
+// Redux Principle ->   
+1. Single source of truth   ->  The entire state of the application is stored in a single js object inside a central store. this ensure 
+                                consistency and makes state predictable.
+
+2. State is Read Only       ->  The only Way to change the state is by dispetching an action then reducer replace current state with newly
+                                update state. This prevents direct mutation and ensure data flow is predictable.
+
+3. Changes are made with pure functions -> State updates are handled by reducers which are pure functions. Reducer takes the previous state 
+                                            and dispatch action then calculate the newly state and replace with previous state.
+
+
+// Key Concept in Redux  -> 
+1. Store  ->  It is the central container that holds the entire application state. It provides methods to access the state dispatch action 
+              and subscribe to changes.
+
+2. Action Creater   ->  Action creater is function. It is a function that creates and return action object.
+
+3. Action           ->  Action is plain js object That describe an event or intention to change the state. It must have 
+                        a type property which describe what happening and optional property payload which represent the data. 
+
+4. dispatch         ->  Dispatch is a method provided by the store to sends action to reducers. Dispatching an action trigger the
+                        reducers to update the state.
+
+5. reducers         ->  Reducer is a pure function that recieves the current state and dispatch action as paramters then calculate
+                        the new state and replace old state with new state reducers must not mutate the state directly.
+
+// need for middleware in Redux ->  By Default redux only support synchronous state update we can not perform any side effects like api calling
+                                    in redux but modern application often need to handle asynchronous task like api calls logging or side effects
+                                    so middleware in redux ex as a bridge between dipatching and action and reaching to reducer. we need middleware 
+                                    for following purposes:
+                                    1. Handling async like api calling or setting timer
+                                    2. logging or monitoring action
+                                    3. error handling
+                                    4. running side effects for reaching to the reducers
+                                    5. centralized control over action flow
+                                    we can use redux thunk, redux saga or redux observable
+
+
+// Redux saga ->  Redux saga is a middleware library for redux that focuses on handling async op and side effects in a more mangable way.
+
+// Key Concept in Redux saga  ->  1.  saga  -> It is a generator function that listen for dispatch action and perform side effects.
+                                  2.  effects-> It is a plain js object that describe an instruction to the middleware. ex making api call
+                                  3.  watcher saga  ->  A saga that watch for spacific action and triggers corresponding worker saga.
+                                  4.  worker saga   ->  A saga that actually performs the effect 
+
+
+// To connect and run react with redux  ->  
+npm i react-redux 
+npm i @reduxjs/toolkit
+npm i redux-saga
+
+npm i react-redux @reduxjs/toolkit redux-saga (all command in one line)
+
+// Rich Text Editor like ms word feature to make text 
+step1: download the rte extract the zip file copy the folder and paste in public in project
+step2: copy the 3 link which exist rte/public/index and paste them in project/index
+
+
+// npm toastify for pop-up message
